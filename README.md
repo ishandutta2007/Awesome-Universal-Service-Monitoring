@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Universal-Service-Monitoring/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Universal-Service-Monitoring?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Universal-Service-Monitoring/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Universal-Service-Monitoring?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -84,85 +84,85 @@ The global Application Performance Management (APM) and observability market is 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Netdata](https://github.com/netdata/netdata)** [![GitHub Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub_Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
   Real-time, zero-configuration infrastructure and application monitoring agent using eBPF collectors to track per-service sockets, latency, and processes.
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
   Industry-standard monitoring system and time-series database for scraping and alerting on standardized service RED/USE metrics across cloud-native environments.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   Open-source OpenTelemetry-native APM providing unified service maps, RED metrics, distributed tracing, and logs in a single interface.
 
-- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
+- **[Grafana Loki](https://github.com/grafana/loki)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/loki?style=social&color=white)](https://github.com/grafana/loki/stargazers)  
   Horizontally-scalable, highly-available log aggregation system inspired by Prometheus, designed to correlate service logs with metrics and traces.
 
-- **[Apache SkyWalking](https://github.com/apache/skywalking)** [![GitHub Stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
+- **[Apache SkyWalking](https://github.com/apache/skywalking)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/skywalking?style=social&color=white)](https://github.com/apache/skywalking/stargazers)  
   CNCF APM and observability analysis platform supporting service mesh telemetry, eBPF profiling (SkyWalking Rover), and automated service topology mapping.
 
-- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub_Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
   CNCF end-to-end distributed tracing platform featuring dynamic service dependency diagrams, latency histograms, and root-cause analysis.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   Cloud-native observability platform built in Rust for logs, metrics, traces, and RUM with built-in SQL/PromQL analytics and low storage overhead.
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   High-performance observability data pipeline for routing, transforming, and aggregating logs and metrics across services.
 
-- **[Kubeshark](https://github.com/kubeshark/kubeshark)** [![GitHub Stars](https://img.shields.io/github/stars/kubeshark/kubeshark?style=social&color=white)](https://github.com/kubeshark/kubeshark/stargazers)  
+- **[Kubeshark](https://github.com/kubeshark/kubeshark)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeshark/kubeshark?style=social&color=white)](https://github.com/kubeshark/kubeshark/stargazers)  
   API traffic viewer and real-time protocol-level inspector (HTTP, gRPC, Kafka, Redis) for Kubernetes clusters.
 
-- **[Grafana Pyroscope](https://github.com/grafana/pyroscope)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white)](https://github.com/grafana/pyroscope/stargazers)  
+- **[Grafana Pyroscope](https://github.com/grafana/pyroscope)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/pyroscope?style=social&color=white)](https://github.com/grafana/pyroscope/stargazers)  
   Open-source continuous profiling platform supporting eBPF and SDK-based profiling to pinpoint service-level performance bottlenecks.
 
-- **[Linkerd](https://github.com/linkerd/linkerd2)** [![GitHub Stars](https://img.shields.io/github/stars/linkerd/linkerd2?style=social&color=white)](https://github.com/linkerd/linkerd2/stargazers)  
+- **[Linkerd](https://github.com/linkerd/linkerd2)** [![GitHub_Stars](https://img.shields.io/github/stars/linkerd/linkerd2?style=social&color=white)](https://github.com/linkerd/linkerd2/stargazers)  
   Ultralight CNCF service mesh providing out-of-the-box golden metrics (success rates, latencies, request volumes) and live service topology via Linkerd Viz.
 
-- **[HyperDX](https://github.com/hyperdxio/hyperdx)** [![GitHub Stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
+- **[HyperDX](https://github.com/hyperdxio/hyperdx)** [![GitHub_Stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
   Open-source observability platform powered by ClickHouse and OpenTelemetry, unifying logs, metrics, traces, and session replays.
 
-- **[Coroot](https://github.com/coroot/coroot)** [![GitHub Stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
+- **[Coroot](https://github.com/coroot/coroot)** [![GitHub_Stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
   Open-source eBPF-based observability and APM tool featuring automated service dependency maps, SLO tracking, and root-cause analysis.
 
-- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector/stargazers)  
   Vendor-agnostic telemetry pipeline for receiving, processing, and exporting traces, metrics, and logs, including service-graph generation.
 
-- **[Pixie](https://github.com/pixie-io/pixie)** [![GitHub Stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
+- **[Pixie](https://github.com/pixie-io/pixie)** [![GitHub_Stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
   CNCF open-source observability tool for Kubernetes that uses eBPF to automatically capture protocol traces, resource metrics, and service maps with zero code changes.
 
-- **[Tempo](https://github.com/grafana/tempo)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
+- **[Tempo](https://github.com/grafana/tempo)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers)  
   High-scale, object-storage-backed distributed tracing backend with automated service graph metrics generation.
 
-- **[Parca](https://github.com/parca-dev/parca)** [![GitHub Stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
+- **[Parca](https://github.com/parca-dev/parca)** [![GitHub_Stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
   Open-source eBPF-based continuous profiling platform for tracking CPU and memory usage across services down to the line-of-code level with minimal overhead.
 
-- **[Cilium Hubble](https://github.com/cilium/hubble)** [![GitHub Stars](https://img.shields.io/github/stars/cilium/hubble?style=social&color=white)](https://github.com/cilium/hubble/stargazers)  
+- **[Cilium Hubble](https://github.com/cilium/hubble)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/hubble?style=social&color=white)](https://github.com/cilium/hubble/stargazers)  
   Distributed networking and security observability platform built on Cilium and eBPF for deep L3/L4/L7 service dependency maps and traffic visibility.
 
-- **[DeepFlow](https://github.com/deepflowio/deepflow)** [![GitHub Stars](https://img.shields.io/github/stars/deepflowio/deepflow?style=social&color=white)](https://github.com/deepflowio/deepflow/stargazers)  
+- **[DeepFlow](https://github.com/deepflowio/deepflow)** [![GitHub_Stars](https://img.shields.io/github/stars/deepflowio/deepflow?style=social&color=white)](https://github.com/deepflowio/deepflow/stargazers)  
   eBPF and Wasm-powered zero-code observability platform providing universal service maps, continuous profiling, and full-stack distributed tracing.
 
-- **[Uptrace](https://github.com/uptrace/uptrace)** [![GitHub Stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
+- **[Uptrace](https://github.com/uptrace/uptrace)** [![GitHub_Stars](https://img.shields.io/github/stars/uptrace/uptrace?style=social&color=white)](https://github.com/uptrace/uptrace/stargazers)  
   Open-source OpenTelemetry APM built on ClickHouse offering automated service graphs, RED metrics, and high-speed trace analysis.
 
-- **[Kiali (Istio Observability)](https://github.com/kiali/kiali)** [![GitHub Stars](https://img.shields.io/github/stars/kiali/kiali?style=social&color=white)](https://github.com/kiali/kiali/stargazers)  
+- **[Kiali (Istio Observability)](https://github.com/kiali/kiali)** [![GitHub_Stars](https://img.shields.io/github/stars/kiali/kiali?style=social&color=white)](https://github.com/kiali/kiali/stargazers)  
   Management console and service mesh observability UI for Istio offering real-time service topology graphs, health telemetry, and traffic validation.
 
-- **[Inspektor Gadget](https://github.com/inspektor-gadget/inspektor-gadget)** [![GitHub Stars](https://img.shields.io/github/stars/inspektor-gadget/inspektor-gadget?style=social&color=white)](https://github.com/inspektor-gadget/inspektor-gadget/stargazers)  
+- **[Inspektor Gadget](https://github.com/inspektor-gadget/inspektor-gadget)** [![GitHub_Stars](https://img.shields.io/github/stars/inspektor-gadget/inspektor-gadget?style=social&color=white)](https://github.com/inspektor-gadget/inspektor-gadget/stargazers)  
   CNCF collection of eBPF-based tools ("gadgets") for debugging, inspecting, and monitoring Kubernetes workloads, network flows, and system calls.
 
-- **[Grafana Beyla](https://github.com/grafana/beyla)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/beyla?style=social&color=white)](https://github.com/grafana/beyla/stargazers)  
+- **[Grafana Beyla](https://github.com/grafana/beyla)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/beyla?style=social&color=white)](https://github.com/grafana/beyla/stargazers)  
   eBPF-based auto-instrumentation tool that inspects application executables and OS networking layers to generate OpenTelemetry RED metrics and traces automatically.
 
-- **[Caretta](https://github.com/groundcover-com/caretta)** [![GitHub Stars](https://img.shields.io/github/stars/groundcover-com/caretta?style=social&color=white)](https://github.com/groundcover-com/caretta/stargazers)  
+- **[Caretta](https://github.com/groundcover-com/caretta)** [![GitHub_Stars](https://img.shields.io/github/stars/groundcover-com/caretta?style=social&color=white)](https://github.com/groundcover-com/caretta/stargazers)  
   Lightweight, open-source eBPF tool by Groundcover that instantly generates a live Kubernetes service dependency map connected directly to Grafana.
 
-- **[Kepler](https://github.com/sustainable-computing-io/kepler)** [![GitHub Stars](https://img.shields.io/github/stars/sustainable-computing-io/kepler?style=social&color=white)](https://github.com/sustainable-computing-io/kepler/stargazers)  
+- **[Kepler](https://github.com/sustainable-computing-io/kepler)** [![GitHub_Stars](https://img.shields.io/github/stars/sustainable-computing-io/kepler?style=social&color=white)](https://github.com/sustainable-computing-io/kepler/stargazers)  
   CNCF eBPF-based exporter that monitors process- and container-level power consumption and resource metrics across Kubernetes services.
 
-- **[OpenTelemetry eBPF Instrumentation (OBI)](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation)** [![GitHub Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-ebpf-instrumentation?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/stargazers)  
+- **[OpenTelemetry eBPF Instrumentation (OBI)](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-ebpf-instrumentation?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/stargazers)  
   Official OpenTelemetry project providing zero-code, kernel-level eBPF auto-instrumentation for HTTP/HTTPS, gRPC, and database protocols.
 
-- **[SkyWalking Rover](https://github.com/apache/skywalking-rover)** [![GitHub Stars](https://img.shields.io/github/stars/apache/skywalking-rover?style=social&color=white)](https://github.com/apache/skywalking-rover/stargazers)  
+- **[SkyWalking Rover](https://github.com/apache/skywalking-rover)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/skywalking-rover?style=social&color=white)](https://github.com/apache/skywalking-rover/stargazers)  
   eBPF-based metrics collector and profiler for Apache SkyWalking enabling zero-code network topology analysis and CPU/off-CPU profiling.
 
 **🧩 Frameworks for building custom systems**: Combine **Grafana Beyla** (zero-code eBPF instrumentation), **OpenTelemetry Collector** (telemetry pipeline & service graph processor), **Prometheus + Tempo** (storage), and **Grafana** (visualization) for a complete, open-source Universal Service Monitoring stack.
