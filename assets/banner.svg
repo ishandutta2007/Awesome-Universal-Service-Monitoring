@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#111b33"/>
+      <stop offset="100%" stop-color="#0d1526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+
+  <!-- Dynamic Animated Telemetry Flows & Service Nodes (Background Layer) -->
+  <g opacity="0.55">
+    <!-- Animated dashed connection lines -->
+    <path d="M 100 70 Q 260 30 420 90 T 760 65 T 1080 110" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="32" to="0" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 140 230 Q 320 270 520 210 T 880 245 T 1100 195" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 80 150 L 220 150 L 340 210 L 520 210" fill="none" stroke="#34d399" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 760 65 L 920 140 L 1080 110" fill="none" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Pulsing Service Nodes -->
+    <g filter="url(#glow)">
+      <circle cx="100" cy="70" r="6" fill="#38bdf8">
+        <animate attributeName="r" values="5;8;5" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="420" cy="90" r="5" fill="#818cf8">
+        <animate attributeName="r" values="4;7;4" dur="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="65" r="6" fill="#c084fc">
+        <animate attributeName="r" values="5;8;5" dur="2.7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1080" cy="110" r="6" fill="#38bdf8">
+        <animate attributeName="r" values="5;8;5" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="140" cy="230" r="5" fill="#34d399">
+        <animate attributeName="r" values="4;7;4" dur="2.9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="520" cy="210" r="6" fill="#818cf8">
+        <animate attributeName="r" values="5;8;5" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="880" cy="245" r="5" fill="#38bdf8">
+        <animate attributeName="r" values="4;7;4" dur="3.3s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1100" cy="195" r="6" fill="#34d399">
+        <animate attributeName="r" values="5;8;5" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Animated Mini RED Metric Bars (Bottom Right) -->
+    <g transform="translate(1010, 235)" opacity="0.7">
+      <rect x="0" y="10" width="8" height="20" rx="2" fill="#38bdf8">
+        <animate attributeName="height" values="12;26;12" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="18;4;18" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="14" y="5" width="8" height="25" rx="2" fill="#818cf8">
+        <animate attributeName="height" values="24;10;24" dur="2.1s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="6;20;6" dur="2.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="28" y="12" width="8" height="18" rx="2" fill="#c084fc">
+        <animate attributeName="height" values="14;28;14" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="16;2;16" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="42" y="8" width="8" height="22" rx="2" fill="#34d399">
+        <animate attributeName="height" values="22;12;22" dur="2.3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="8;18;8" dur="2.3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Foreground Layer: Title & Subtitle (Always on top, never obscured) -->
+  <g>
+    <rect x="150" y="75" width="900" height="150" rx="16" fill="#0a0f1e" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
+    <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="url(#accentGrad)" letter-spacing="0.5">
+      Awesome Universal Service Monitoring
+    </text>
+    <text x="600" y="182" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1" letter-spacing="0.4">
+      Zero-Instrumentation Observability • eBPF Service Discovery • Golden Signals
+    </text>
+  </g>
+</svg>
